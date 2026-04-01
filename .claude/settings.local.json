@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -h \"^export\" /Users/jorge/Documents/jorge/src/components/ui/*.tsx)",
+      "Bash(npx tsc:*)",
+      "Bash(npx:*)"
+    ]
+  }
+}
